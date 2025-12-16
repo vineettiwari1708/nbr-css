@@ -1,0 +1,25 @@
+.royella-blog-area
+{
+	padding: 0px 0 0px!important;
+}
+
+/* Ensure the padding is removed for all screen sizes */
+.col-lg-12, .col-md-12, .col-sm-12 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+.resort-contact .booking-input-box h4{margin-top:revert;}
+
+.booking-input-box input {
+	width: 100% !important;}
+
+.booking-input-box select {
+	width: 100% !important;}
+
+.sidebar-social-icon ul li a{
+	background:#C19E68!important;
+}
+
+
+
+
